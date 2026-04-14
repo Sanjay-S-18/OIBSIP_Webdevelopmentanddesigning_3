@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-mesh">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <main class="converter-wrapper">
+        <div class="glass-card">
+            <h1 class="title">Temp<span class="highlight">Convert</span></h1>
+            <p class="subtitle">Fast & precise temperature conversions</p>
+
+            <div class="input-group">
+                <label for="temperature">Temperature</label>
+                <div class="input-container">
+                    <input type="number" id="temperature" placeholder="Enter value..." step="any" required>
+                    <div class="error-message" id="error-msg">Please enter a valid number</div>
+                </div>
+            </div>
+
+            <div class="controls-group">
+                <div class="select-group">
+                    <label for="from-unit">From</label>
+                    <div class="custom-select">
+                        <select id="from-unit">
+                            <option value="celsius">Celsius (°C)</option>
+                            <option value="fahrenheit">Fahrenheit (°F)</option>
+                            <option value="kelvin">Kelvin (K)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="swap-icon" title="Swap units">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7 10v12" />
+                        <path d="M15 14v-8" />
+                        <path d="m11 18-4 4-4-4" />
+                        <path d="m19 6-4-4-4 4" />
+                    </svg>
+                </div>
+
+                <div class="select-group">
+                    <label for="to-unit">To</label>
+                    <div class="custom-select">
+                        <select id="to-unit">
+                            <option value="fahrenheit">Fahrenheit (°F)</option>
+                            <option value="celsius">Celsius (°C)</option>
+                            <option value="kelvin">Kelvin (K)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <button id="convert-btn" class="primary-btn">
+                <span>Convert</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                </svg>
+            </button>
+
+            <div class="result-container" id="result-container">
+                <div class="result-label">Result</div>
+                <div class="result-value" id="result-value">--</div>
+                <div class="result-formula" id="result-formula">--</div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
